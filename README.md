@@ -7,23 +7,23 @@
 Estudio **Tecnología en Desarrollo de Software** en el ITM (Medellín, Colombia) y comparto en vivo cómo aprendo a programar con ayuda de la IA.
 
 - 💻 Ahora mismo: Java, estructuras de datos y POO
-- 📚 Lo siguiente: bases de datos (MySQL) y Flutter
+- 📚 Lo siguiente: bases de datos (MySQL)
 - 🤖 Uso IA (Claude) como apoyo para aprender y construir herramientas propias
 - 🔴 Programo en vivo en TikTok, con tareas reales de la universidad
 
 ## 🛠️ Tecnologías
 
 ![Java](https://img.shields.io/badge/Java-0A081E?style=for-the-badge&logo=openjdk&logoColor=00E5FF)
-![Python](https://img.shields.io/badge/Python-0A081E?style=for-the-badge&logo=python&logoColor=00E5FF)
-![Dart](https://img.shields.io/badge/Dart-0A081E?style=for-the-badge&logo=dart&logoColor=00E5FF)
-![Flutter](https://img.shields.io/badge/Flutter-0A081E?style=for-the-badge&logo=flutter&logoColor=00E5FF)
+![Claude Code](https://img.shields.io/badge/Claude_Code-0A081E?style=for-the-badge&logo=claude&logoColor=A855F7)
 ![Git](https://img.shields.io/badge/Git-0A081E?style=for-the-badge&logo=git&logoColor=A855F7)
 ![IntelliJ IDEA](https://img.shields.io/badge/IntelliJ_IDEA-0A081E?style=for-the-badge&logo=intellijidea&logoColor=A855F7)
 ![VS Code](https://img.shields.io/badge/VS_Code-0A081E?style=for-the-badge&logo=visualstudiocode&logoColor=A855F7)
 
-## 🚀 Proyecto destacado
+## 🚀 Proyectos destacados
 
-**[Renting de carros](https://github.com/juandaeltorres/Renting-de-carros)**: sistema de renting de carros en Java, proyecto final de Estructura de Datos (2026-2), hecho en equipo con [@saraselene-dev](https://github.com/saraselene-dev).
+- **[Sistema de renting de carros](https://github.com/juandaeltorres/sistema-renting-carros)**: gestión de clientes, vehículos y contratos de renting en Java. Proyecto final de Estructura de Datos (ITM 2026-2), hecho en equipo con [@saraselene-dev](https://github.com/saraselene-dev).
+- **App académica**: app móvil de uso personal para organizar la universidad (notas, promedios y proyección, horario, tareas, calendario y avance en el pensum). Creada 100 % con Claude Code.
+- **Reto IA ITM**: trabajo en equipo con [@saraselene-dev](https://github.com/saraselene-dev) para la primera hackathon con IA del ITM (2026-2).
 
 ## 📲 Sígueme
 
