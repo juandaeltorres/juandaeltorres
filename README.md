@@ -22,8 +22,8 @@ Estudio **Tecnología en Desarrollo de Software** en el ITM (Medellín, Colombia
 ## 🚀 Proyectos destacados
 
 - **[Sistema de renting de carros](https://github.com/juandaeltorres/sistema-renting-carros)**: gestión de clientes, vehículos y contratos de renting en Java. Proyecto final de Estructura de Datos (ITM 2026-2), hecho en equipo con [@saraselene-dev](https://github.com/saraselene-dev).
-- **App académica**: app móvil de uso personal para organizar la universidad (notas, promedios y proyección, horario, tareas, calendario y avance en el pensum). Creada 100 % con Claude Code.
-- **Reto IA ITM**: trabajo en equipo con [@saraselene-dev](https://github.com/saraselene-dev) para la primera hackathon con IA del ITM (2026-2).
+- **[App académica](https://github.com/juandaeltorres/app_academica)**: app móvil de uso personal para organizar la universidad (notas, promedios y proyección, horario, tareas, calendario y avance en el pensum). Creada 100 % con Claude Code.
+- **[Reto IA ITM](https://github.com/juandaeltorres/Reto-IA-ITM)**: trabajo en equipo con [@saraselene-dev](https://github.com/saraselene-dev) para la primera hackathon con IA del ITM (2026-2).
 
 ## 📲 Sígueme
 
