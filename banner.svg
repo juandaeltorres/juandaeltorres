@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#040610"/>
+      <stop offset="1" stop-color="#0E0826"/>
+    </linearGradient>
+    <linearGradient id="line" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#00AAFF"/>
+      <stop offset="1" stop-color="#A855F7"/>
+    </linearGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M40 0H0V40" fill="none" stroke="#00AAFF" stroke-opacity="0.07"/>
+    </pattern>
+    <radialGradient id="glowA" cx="0.15" cy="0.2" r="0.5">
+      <stop offset="0" stop-color="#00AAFF" stop-opacity="0.35"/>
+      <stop offset="1" stop-color="#00AAFF" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowB" cx="0.9" cy="0.9" r="0.5">
+      <stop offset="0" stop-color="#A855F7" stop-opacity="0.35"/>
+      <stop offset="1" stop-color="#A855F7" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="neon" x="-20%" y="-50%" width="140%" height="200%">
+      <feGaussianBlur stdDeviation="4" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+  <rect width="1200" height="300" fill="url(#bg)"/>
+  <rect width="1200" height="300" fill="url(#grid)"/>
+  <rect width="1200" height="300" fill="url(#glowA)"/>
+  <rect width="1200" height="300" fill="url(#glowB)"/>
+  <rect x="12" y="12" width="1176" height="276" rx="18" fill="none" stroke="url(#line)" stroke-width="2" filter="url(#neon)"/>
+  <text x="60" y="80" font-family="Consolas, 'DejaVu Sans Mono', monospace" font-size="26" font-weight="bold" fill="#00E5FF" filter="url(#neon)">&lt;/&gt; TECH • DEV • IA</text>
+  <text x="60" y="160" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="64" font-weight="800" fill="#F0F4FF">Juan David Torres</text>
+  <text x="60" y="208" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="26" font-style="italic" font-weight="600" fill="#96A0BE">Aprendiendo desarrollo de software en tiempos de IA</text>
+  <text x="60" y="258" font-family="Consolas, 'DejaVu Sans Mono', monospace" font-size="22" fill="#00AAFF">$ whoami <tspan fill="#F0F4FF">@juandaeltorres</tspan><tspan fill="#00E5FF">_</tspan></text>
+</svg>
